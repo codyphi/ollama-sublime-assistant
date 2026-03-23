@@ -1,0 +1,9 @@
+[
+  { "keys": ["ctrl+shift+o"], "command": "ollama_chat" },
+  { "keys": ["ctrl+shift+a"], "command": "ollama_chat_ask_selection" },
+  { "keys": ["ctrl+shift+e"], "command": "ollama_chat_explain" },
+  { "keys": ["ctrl+shift+r"], "command": "ollama_chat_refactor" },
+  { "keys": ["ctrl+shift+f"], "command": "ollama_chat_fix" },
+  { "keys": ["ctrl+shift+."], "command": "ollama_chat_stop" },
+  { "keys": ["ctrl+shift+x"], "command": "ollama_chat_clear" }
+]

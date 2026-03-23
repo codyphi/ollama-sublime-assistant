@@ -1,0 +1,9 @@
+[
+  { "caption": "Ollama: Ask (free prompt)",    "command": "ollama_chat" },
+  { "caption": "Ollama: Ask about Selection",  "command": "ollama_chat_ask_selection" },
+  { "caption": "Ollama: Explain Code",         "command": "ollama_chat_explain" },
+  { "caption": "Ollama: Refactor Code",        "command": "ollama_chat_refactor" },
+  { "caption": "Ollama: Fix Bugs",             "command": "ollama_chat_fix" },
+  { "caption": "Ollama: Stop Generation",      "command": "ollama_chat_stop" },
+  { "caption": "Ollama: Clear History",        "command": "ollama_chat_clear" }
+]
